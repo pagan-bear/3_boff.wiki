@@ -82,7 +82,7 @@ Include links to your social media profiles and other external websites linked t
 ## 9. Content 
 What types of content will be on your website – e.g. text, photos, audio, and their current format – e,g. digitized hard copy? 	**text**, **photos**, **media (video/audio)**<br>
 Social links:  **Twitter**, **Instagram**, **Facebook**<br>
-Sponsor links:  **Brooklyn City Hall**, **Brooklyn Bridge Park**
+Sponsor links:  **Brooklyn Borough Hall**, **Brooklyn Bridge Park**
 What content is now produced? 	**None**<br>
 What new content needs to be produced? 	**None**<br>
 Do you need assistance with producing new content? 	**No**<br>
