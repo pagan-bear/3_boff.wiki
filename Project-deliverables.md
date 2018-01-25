@@ -1,5 +1,3 @@
-# Project deliverables
-***
 ## 1. Website prototype
 
 You'll need to make a first version of the site that meets all the requirements Jennifer explained above. The website prototype should be in HTML and CSS with Bootstrap. You don't actually need to buy the .com or the .org though; you can simply propose it in your project brief.
