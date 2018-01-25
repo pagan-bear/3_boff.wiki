@@ -1,6 +1,5 @@
 # **WEBSITE BRIEF**
-### Brooklyn Vibes Events Co.
-### August 2018
+#### Brooklyn Vibes Events Co., January 2018
 
 # Project Title: Brooklyn Outdoor Film Festival (BOFF)
 
@@ -10,8 +9,9 @@
 * +1 (718) NYC BOFF (692 2633)
 
 ## 2. Budget & Timing
-$3,500 USD
-Festival date/schedule: 18:00-00:00, August 5<sup>th</sup>–8<sup>th</sup>, 2018
+* Budget: $3,500 USD
+* Festival date: Aug 5<sup>th</sup>–8<sup>th</sup>, 2018
+* Festival hours: 1800-midnight
 
 ## 3. Festival Details
 <table>
@@ -39,13 +39,13 @@ Site should provide:
 * link to Brooklyn City news website and Brooklyn Bridge Park website
 * social links to BOFF accounts for: Twitter, Instagram, Facebook
 * pre-registration page/form
-* have a "professional" web address (https://www.boff.org
+* have a "professional" web address (suggested URL – https://www.boff.org)
 
 Additionally, the site should appeal to all ages and have a "professional" web address.
 
 ## 5. Proposed website architecture 
-Number of sections: Page layout will be based on "EventGo - One Page Event Landing Page" PSD.
-Number of pages:	1
+Number of sections: Page layout will be based on "EventGo - One Page Event Landing Page" PSD.<br>
+Number of pages:	1<br>
 What features should your website have? 	
 * SEO-friendly
 * News
@@ -75,23 +75,23 @@ What features should your website have?
 * brooklyn outdoor films 
 
 ## 8. Social Media 
-Do you have an existing social media strategy? 	**Yes**
-Do you need help with social media profiles setup? 	**No**
-Include links to your social media profiles and other external websites linked to this project (e.g. Facebook, Twitter, YouTube) 	**Yes**
+Do you have an existing social media strategy? 	**Yes**<br>
+Do you need help with social media profiles setup? 	**No**<br>
+Include links to your social media profiles and other external websites linked to this project (e.g. Facebook, Twitter, YouTube) 	**Yes - social media and event sponsors**
 
 ## 9. Content 
-What types of content will be on your website – e.g. text, photos, audio, and their current format – e,g. digitized hard copy? 	**text**, **photos**, **media (video/audio)**
-social links: **Twitter**, **Instagram**, **Facebook**
-What content is now produced? 	**None**
-What new content needs to be produced? 	**None**
-Do you need assistance with producing new content? 	**No**
+What types of content will be on your website – e.g. text, photos, audio, and their current format – e,g. digitized hard copy? 	**text**, **photos**, **media (video/audio)**<br>
+Social links:  **Twitter**, **Instagram**, **Facebook**<br>
+Sponsor links:  **Brooklyn City Hall**, **Brooklyn Bridge Park**
+What content is now produced? 	**None**<br>
+What new content needs to be produced? 	**None**<br>
+Do you need assistance with producing new content? 	**No**<br>
 
 ## 10. Any Other Comments?
-* Site to be created using HTML5/CSS3/Bootstrap
-* Site prototype is only required - not fully functional website
-* Site to include specific, existing internet based streaming audio/video content
-* Registration form does not have to be functional for prototype
+* Site to be created using HTML5/CSS3/Bootstrap<br>
+* Site prototype is only required - not fully functional website<br>
+* Site to include specific, existing internet based streaming audio/video content<br>
+* Registration form does not have to be functional for prototype<br>
 * Site does not have to be hosted for prototype
-
 
 
