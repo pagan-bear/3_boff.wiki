@@ -4,6 +4,6 @@ This is project 3 of OpenClassrooms' Web Front End Developer course.
 
 Full details are on the following pages.
 
-Description
-Project Brief
-Project Deliverables
+1. Description
+2. Project Brief
+3. Project Deliverables
